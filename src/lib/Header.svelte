@@ -1,5 +1,8 @@
 <header class="masthead">
-  <p class="kicker">Claude Code · Field Notes</p>
+  <nav class="topnav">
+    <p class="kicker">Claude Code · Field Notes</p>
+    <a class="navlink" href="#/standardization">Team standardization proposal →</a>
+  </nav>
   <h1>Tips &amp; Tricks</h1>
   <p class="lede">A working reference for getting sharper results and burning fewer tokens — commands, keyboard shortcuts, a session strategy, and a few plugins worth installing.</p>
 
@@ -12,6 +15,14 @@
 <style>
   .masthead{margin-bottom:44px;}
 
+  .topnav{
+    display:flex;
+    align-items:baseline;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px 20px;
+    margin:0 0 14px;
+  }
   .kicker{
     font-family:"IBM Plex Mono",monospace;
     font-size:12px;
@@ -19,8 +30,17 @@
     letter-spacing:0.22em;
     text-transform:uppercase;
     color:var(--accent);
-    margin:0 0 14px;
+    margin:0;
   }
+  .navlink{
+    font-family:"IBM Plex Mono",monospace;
+    font-size:12.5px;
+    color:var(--ink-soft);
+    text-decoration:none;
+    border-bottom:1px solid var(--line);
+    white-space:nowrap;
+  }
+  .navlink:hover{color:var(--accent-deep);border-bottom-color:var(--accent);}
 
   .masthead h1{
     font-family:"Space Grotesk",sans-serif;
