@@ -1,7 +1,7 @@
 export const commands = [
   { name: '/usage', desc: 'Check your rate limit.' },
   { name: '/cost', desc: 'Detailed token usage and cost stats for the session.' },
-  { name: '/compact', desc: 'Compress the conversation to free up context on long sessions — <em>better than /clear paired with a plan.md</em>.' },
+  { name: '/compact', desc: 'Compress the conversation to free up context on long sessions ( better use <em>/clear</em> paired with a <em>plan.md</em> ).' },
   { name: '/clear', desc: 'Clear the current session and reset context usage.' },
   { name: '/export', desc: 'Export the conversation to a text file. Takes an optional <em>[filename]</em>.' },
   { name: '/model', desc: 'Switch between models (Opus, Sonnet…).' },
@@ -13,9 +13,9 @@ export const commands = [
 ];
 
 export const shortcuts = [
-  { glyph: '⎋', name: 'Esc ×2', desc: 'Jump back to the last checkpoint.' },
-  { glyph: '$', name: '!', desc: 'Enter shell mode straight from the Claude CLI.' },
-  { glyph: '@', name: '@', desc: 'Mention filenames — easier for Claude to resolve than a bare filename.' },
+  { glyph: '|', name: 'Esc ×2', desc: 'Jump back to the last checkpoint.' },
+  { glyph: '|', name: '!', desc: 'Enter shell mode straight from the Claude CLI.' },
+  { glyph: '|', name: '@', desc: 'Mention filenames — easier for Claude to resolve than a bare filename.' },
 ];
 
 export const flowSteps = [

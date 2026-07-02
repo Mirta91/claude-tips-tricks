@@ -5,7 +5,7 @@
 
   <div class="term" role="img" aria-label="Terminal showing the claude command being run in the CADKit project directory">
     <div class="term-bar"><span></span><span></span><span></span></div>
-    <div class="term-line"><span class="path">mirta@cadkit</span> <span style="color:#6f7d75">~/ottobock $</span> <span class="cmd">claude</span><span class="cursor" aria-hidden="true"></span></div>
+    <div class="term-line"><span class="path">mirta@val</span> <span style="color:#6f7d75">~/projects $</span> <span class="cmd">claude</span><span class="cursor" aria-hidden="true"></span></div>
   </div>
 </header>
 

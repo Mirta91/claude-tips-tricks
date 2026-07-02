@@ -1,5 +1,5 @@
 <script>
-  let { glyph = '/', name, desc } = $props();
+  let { glyph = '|', name, desc } = $props();
 </script>
 
 <div class="row" tabindex="0"><span class="glyph">{glyph}</span><span class="cmd-name">{name}</span><span class="cmd-desc">{@html desc}</span></div>
