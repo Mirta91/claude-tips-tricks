@@ -15,24 +15,6 @@
     { name: '/pr-prep', tag: 'new', desc: 'Pre-PR checklist: copyright headers on new files, <code>lint</code> + <code>type-check</code>, test-coverage reminder, and a drafted conventional commit message.' },
   ];
 
-  const onboardingSteps = [
-    { title: 'Pull', desc: '<code>git pull</code> — skills and settings appear automatically, no manual setup.' },
-    { title: 'Keep tokens local', desc: 'Personal tokens stay in <code>.claude/settings.local.json</code>; Claude Code merges it with the shared <code>settings.json</code>.' },
-    { title: 'Generate a ramp-up doc', desc: 'Run <code>/team-onboarding</code> — produces a personalized onboarding doc from the committed CLAUDE.md, skills, and config.' },
-    { title: 'Try the skills', desc: 'Run <code>/code-review</code> on the current diff, <code>/workflow</code> on any DSL file.' },
-  ];
-
-  const planTasks = [
-    { title: 'Task 1 — Commit design docs', desc: 'Track the design spec and this plan under <code>docs/superpowers/</code> so teammates can read the rationale.' },
-    { title: 'Task 3 — Gitignore + settings.json', desc: 'Add the <code>.claude/settings.local.json</code> gitignore rule, create the shared <code>.claude/settings.json</code> allowlist, verify with <code>check-ignore</code> and a JSON parse, then commit.' },
-    { title: 'Task 4 — Update CLAUDE.md', desc: 'Insert an "Available Skills" section listing the 4 skills and the local-only settings note, then commit CLAUDE.md to git for the first time.' },
-    { title: 'Task 5 — Commit existing workflow skill', desc: 'The <code>/workflow</code> skill already exists locally with correct frontmatter — just <code>git add</code> it.' },
-    { title: 'Task 6 — Create /code-review skill', desc: 'New SKILL.md: lint/type-check first, copyright header check on new files, then the project-specific rule table, output as <code>path:line: severity: problem. fix.</code>' },
-    { title: 'Task 7 — Create /new-plugin skill', desc: 'New SKILL.md walking through FrontendPlugin vs BackendPlugin, file creation, registry, workflow wiring, and the test template.' },
-    { title: 'Task 8 — Create /pr-prep skill', desc: 'New SKILL.md: copyright check → lint + type-check → test-coverage check → conventional commit message draft.' },
-    { title: 'Task 9 — End-to-end verification', desc: 'Confirm all 6 files are tracked, <code>settings.local.json</code> stays gitignored, all 4 skills appear in the picker, and <code>/code-review</code> smoke-tests clean.' },
-  ];
-
   const verification = [
     'A fresh <code>git clone</code> has all 4 skills available in Claude Code.',
     '<code>/code-review</code> on a diff with a missing copyright header flags it.',
@@ -190,27 +172,6 @@ auth tokens and personal Claude Code config go there.`}</pre>
     <p><strong>After merging:</strong> <code>git pull</code>, open Claude Code in Core, skills appear. Your existing <code>settings.local.json</code> still works &mdash; it merges with the shared settings.</p>
     <p><strong>Phase 2:</strong> role-based agents (reviewer, architect) for parallel/background work &mdash; once we've used the skills for a sprint and know what we actually need.</p>
   </div>
-</section>
-
-<section>
-  <p class="eyebrow">08 &middot; Plan</p>
-  <h2>Task breakdown</h2>
-  <p class="p footnote">7 files, all config/docs &mdash; no source code changes. Committed to branch <code>NumberField-scrolling</code>, PR opened separately against <code>dev</code>.</p>
-  <ol class="flow">
-    {#each planTasks as task}
-      <FlowStep title={task.title} desc={task.desc} />
-    {/each}
-  </ol>
-</section>
-
-<section>
-  <p class="eyebrow">09 &middot; Onboarding</p>
-  <h2>Per-developer, after merge</h2>
-  <ol class="flow">
-    {#each onboardingSteps as step}
-      <FlowStep title={step.title} desc={step.desc} />
-    {/each}
-  </ol>
 </section>
 
 <section>
